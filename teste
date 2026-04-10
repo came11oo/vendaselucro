@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método Exclusivo Masculino</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0c0c0c;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 32px;
+}
+
+h2 {
+    color: #fff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #00ff88;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid #222;
+}
+
+.highlight {
+    color: #00ff88;
+}
+
+.box {
+    background: #1a1a1a;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container section">
+    <h1>🚨 Descubra o Método Que Está Transformando a Vida de Homens em Poucos Dias</h1>
+    <p>Mesmo que você já tenha tentado de tudo e nada funcionou…</p>
+    <a href="https://ev.braip.com/ref?pl=pla5ldpo&ck=che39z7x&af=afie08yv49" class="btn">QUERO COMEÇAR AGORA</a>
+</div>
+
+<div class="container section">
+    <h2>😞 Você passa por isso?</h2>
+    <div class="box">Falta de confiança na hora H</div>
+    <div class="box">Ansiedade e insegurança</div>
+    <div class="box">Desempenho abaixo do esperado</div>
+</div>
+
+<div class="container section">
+    <h2>⚠️ O problema não é você</h2>
+    <p>A verdade é que ninguém te ensinou o método certo…</p>
+</div>
+
+<div class="container section">
+    <h2>💡 Apresentamos o <span class="highlight">Método Exclusivo</span></h2>
+    <p>Um treinamento completo com técnicas naturais para melhorar seu desempenho, controle e confiança.</p>
+
+    <div class="box">✔ Técnicas avançadas</div>
+    <div class="box">✔ Resultados rápidos</div>
+    <div class="box">✔ Método comprovado</div>
+
+    <a href="https://ev.braip.com/ref?pl=pla5ldpo&ck=che39z7x&af=afie08yv49" class="btn">QUERO TER RESULTADOS</a>
+</div>
+
+<div class="container section">
+    <h2>🔥 Benefícios</h2>
+    <div class="box">Mais confiança</div>
+    <div class="box">Mais controle</div>
+    <div class="box">Mais desempenho</div>
+</div>
+
+<div class="container section">
+    <h2>🔒 Garantia 100%</h2>
+    <p>Você tem 7 dias para testar. Se não gostar, devolvemos seu dinheiro.</p>
+</div>
+
+<div class="container section">
+    <h2>💳 Oferta Especial</h2>
+    <p>De <s>R$197</s> por apenas <span class="highlight">R$47</span></p>
+    <a href="https://ev.braip.com/ref?pl=pla5ldpo&ck=che39z7x&af=afie08yv49" class="btn">GARANTIR ACESSO</a>
+</div>
+
+<div class="container section">
+    <h2>❓ Perguntas Frequentes</h2>
+    <p><strong>Funciona mesmo?</strong><br>Sim, método testado.</p>
+    <p><strong>Quando vejo resultados?</strong><br>Alguns em poucos dias.</p>
+</div>
+
+</body>
+</html>
